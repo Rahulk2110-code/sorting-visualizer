@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sorting Algorithm Visualizer</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>Sorting Algorithm Visualizer</h1>
+            <p class="subtitle">Bubble Sort Animation</p>
+        </header>
+
+        <div class="controls">
+            <button id="generateBtn" class="btn btn-primary">Generate New Array</button>
+            <button id="sortBtn" class="btn btn-success">Start Sorting</button>
+            <button id="resetBtn" class="btn btn-secondary">Reset</button>
+            <div class="slider-container">
+                <label for="speedSlider">Speed:</label>
+                <input type="range" id="speedSlider" min="1" max="100" value="50">
+                <span id="speedValue">50</span>
+            </div>
+            <div class="slider-container">
+                <label for="sizeSlider">Array Size:</label>
+                <input type="range" id="sizeSlider" min="10" max="100" value="30">
+                <span id="sizeValue">30</span>
+            </div>
+        </div>
+
+        <div class="status-bar">
+            <span id="statusText">Ready - Click 'Generate New Array' to start</span>
+            <span id="comparisonCount">Comparisons: 0</span>
+            <span id="swapCount">Swaps: 0</span>
+        </div>
+
+        <div id="arrayContainer" class="array-container"></div>
+
+        <div class="legend">
+            <div class="legend-item">
+                <div class="legend-color unsorted"></div>
+                <span>Unsorted</span>
+            </div>
+            <div class="legend-item">
+                <div class="legend-color comparing"></div>
+                <span>Comparing</span>
+            </div>
+            <div class="legend-item">
+                <div class="legend-color swapping"></div>
+                <span>Swapping</span>
+            </div>
+            <div class="legend-item">
+                <div class="legend-color sorted"></div>
+                <span>Sorted</span>
+            </div>
+        </div>
+    </div>
+
+    <script src="sort-visualizer.js"></script>
+</body>
+</html>
+
